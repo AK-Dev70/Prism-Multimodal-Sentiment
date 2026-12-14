@@ -1,0 +1,47 @@
+{
+  "test-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/mteb/MMSoc_Memotion_corrected/resolve/main/data/test-00000-of-00001.parquet",
+    "bytes": 75547441,
+    "sha256": "1a87a627680fa76e96f60e7802c23c8577137b3ea8d7966cbc027807c2c1ff28"
+  },
+  "train-00000-of-00002.parquet": {
+    "url": "https://huggingface.co/datasets/mteb/MMSoc_Memotion_corrected/resolve/main/data/train-00000-of-00002.parquet",
+    "bytes": 295871130,
+    "sha256": "52e324f34b2631657b8fc3d3ea1ce237a4c3679473f2518bd5bdbfbf42d77d24"
+  },
+  "train-00001-of-00002.parquet": {
+    "url": "https://huggingface.co/datasets/mteb/MMSoc_Memotion_corrected/resolve/main/data/train-00001-of-00002.parquet",
+    "bytes": 295416454,
+    "sha256": "8141a235a0245ffb07d8de86b9dab04f1f71947f543df93352d7532d76fd9e2e"
+  },
+  "validation-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/mteb/MMSoc_Memotion_corrected/resolve/main/data/validation-00000-of-00001.parquet",
+    "bytes": 70843936,
+    "sha256": "3a26f81a1ceba850234082ba34dca51361d936d2354c2a057d9e71d24e534982"
+  },
+  "weights/clip.json": {
+    "url": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/tokenizer.json",
+    "bytes": 2224119,
+    "sha256": "f7f3b7af117d467b58374797691a6438d3e6b9e9cef800dfd5dced7f697a90cd"
+  },
+  "weights/clip.onnx": {
+    "url": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/onnx/text_model_quantized.onnx",
+    "bytes": 64504507,
+    "sha256": "73baab855d406190da9faa498cfedf65f15cf309f4cc7385b7b032e6d08e5c3a"
+  },
+  "weights/tone.json": {
+    "url": "https://huggingface.co/Xenova/twitter-roberta-base-sentiment-latest/resolve/main/tokenizer.json",
+    "bytes": 2108615,
+    "sha256": "1e6506713f00e34406a757acb80f9f3233c1c3950857d32bbc41bcd419d5d8b6"
+  },
+  "weights/tone.onnx": {
+    "url": "https://huggingface.co/Xenova/twitter-roberta-base-sentiment-latest/resolve/main/onnx/model_quantized.onnx",
+    "bytes": 125905426,
+    "sha256": "046f7e4cc46b399558fa9b2de966f6b0d42c69e4b01f582bfb4099b01a0bb5d7"
+  },
+  "weights/vision.onnx": {
+    "url": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/onnx/vision_model_quantized.onnx",
+    "bytes": 89117001,
+    "sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+  }
+}

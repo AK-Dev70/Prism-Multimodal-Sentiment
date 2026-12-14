@@ -1,0 +1,11 @@
+*
+!requirements.txt
+!prism/
+!prism/*.py
+!prism/*.json
+!artifacts/
+!artifacts/fusion.npz
+!artifacts/metrics.json
+!web/
+!web/live.html
+**/__pycache__/

@@ -1,0 +1,14 @@
+.venv/
+.ml/
+cache/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.onnx
+*.parquet
+.env
+*.log
+*.zip
+.DS_Store

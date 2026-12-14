@@ -1,0 +1,51 @@
+PRISM    /    MULTIMODAL SENTIMENT AND EMOTION ANALYSIS
+Windows quick start   |   64-bit Python 3.12   |   CPU only
+
+1   EXTRACT THE ENTIRE ZIP
+    Right-click the ZIP > Extract All. Choose a short writable location.
+    Open the Prism folder. You do not need Git, Node, Docker or a GPU.
+
+2   TRY IT IMMEDIATELY
+    Open docs\index.html in Chrome or Edge. No installation is required.
+    Try example 04, Cold coffee. Switch between Both, Text and Image.
+    Compare the caption tone with the combined score. Scroll down to see
+    attention, visual prompts, word changes and the image patch grid.
+    Open Evaluation and select a model to inspect its confusion matrix.
+    The six examples use saved predictions. This mode works offline.
+
+3   ANALYZE YOUR OWN POSTS
+    Install 64-bit Python 3.12 with the Python launcher if necessary.
+    Double-click Start Prism.cmd. On first launch, allow a few minutes
+    for Python packages and about 284 MB of model files to download.
+    Reserve at least 2 GB of free space. Internet is needed for setup.
+    The starter creates .venv and cache in this folder. Keep them here.
+    Subsequent runs use the verified local files.
+
+    When ready, the browser opens http://127.0.0.1:8751
+    In Both mode, select Change image and enter your English caption.
+    Click Analyze input. It may take several seconds on a laptop CPU.
+    To use just one input, switch to Text or Image. The app does not
+    read words from pictures automatically. Supply the caption yourself.
+    Export JSON saves scores and the caption to your browser downloads.
+    Close the terminal or press Ctrl+C to stop the server.
+
+4   IF YOU GET STUCK
+    From PowerShell in the extracted folder, run
+        py -3.12 --version
+        py -3.12 launch.py
+    If the first command fails, install Python 3.12 x64 from python.org.
+    If the browser stays closed, open the address above manually.
+    If port 8751 is busy, stop the earlier instance before retrying.
+    If a download fails, check internet access to PyPI and Hugging Face.
+    Retry the launcher. It keeps completed, verified files.
+    For DLL load failures, check the Microsoft Visual C++ x64 runtime.
+    To move the app, extract a clean copy and launch it again.
+    Do not copy a Python virtual environment between folders or PCs.
+
+5   FOR A DEEPER REVIEW
+    README.md gives the project overview. See docs\MODEL_CARD.md for
+    metrics and limitations and docs\RUNBOOK.md for training, batch
+    scoring, the API and the optional Colab workflow.
+
+Use only material you have permission to analyze. This is an educational
+research prototype. It cannot establish anyone's emotions or intentions.

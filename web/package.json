@@ -1,0 +1,14 @@
+{
+  "name": "prism-studio",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild app.jsx --bundle --minify --legal-comments=inline --outfile=bundle.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "private": true
+}

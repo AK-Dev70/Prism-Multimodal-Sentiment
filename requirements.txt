@@ -1,0 +1,9 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+python-multipart==0.0.32
+numpy==2.3.5
+onnxruntime==1.22.1
+tokenizers==0.22.2
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
